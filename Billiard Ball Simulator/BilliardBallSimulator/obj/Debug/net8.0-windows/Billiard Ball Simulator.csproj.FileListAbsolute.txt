@@ -1,0 +1,20 @@
+C:\Users\drake\OneDrive\Desktop\GithubRepos\education-demonstrations\Billiard Ball Simulator\BilliardBallSimulator\bin\Debug\net8.0-windows\Billiard Ball Simulator.exe
+C:\Users\drake\OneDrive\Desktop\GithubRepos\education-demonstrations\Billiard Ball Simulator\BilliardBallSimulator\bin\Debug\net8.0-windows\Billiard Ball Simulator.deps.json
+C:\Users\drake\OneDrive\Desktop\GithubRepos\education-demonstrations\Billiard Ball Simulator\BilliardBallSimulator\bin\Debug\net8.0-windows\Billiard Ball Simulator.runtimeconfig.json
+C:\Users\drake\OneDrive\Desktop\GithubRepos\education-demonstrations\Billiard Ball Simulator\BilliardBallSimulator\bin\Debug\net8.0-windows\Billiard Ball Simulator.dll
+C:\Users\drake\OneDrive\Desktop\GithubRepos\education-demonstrations\Billiard Ball Simulator\BilliardBallSimulator\bin\Debug\net8.0-windows\Billiard Ball Simulator.pdb
+C:\Users\drake\OneDrive\Desktop\GithubRepos\education-demonstrations\Billiard Ball Simulator\BilliardBallSimulator\bin\Debug\net8.0-windows\GDIDrawer.dll
+C:\Users\drake\OneDrive\Desktop\GithubRepos\education-demonstrations\Billiard Ball Simulator\BilliardBallSimulator\obj\Debug\net8.0-windows\Billiard Ball Simulator.csproj.AssemblyReference.cache
+C:\Users\drake\OneDrive\Desktop\GithubRepos\education-demonstrations\Billiard Ball Simulator\BilliardBallSimulator\obj\Debug\net8.0-windows\Lab2_DrakeB.Form1.resources
+C:\Users\drake\OneDrive\Desktop\GithubRepos\education-demonstrations\Billiard Ball Simulator\BilliardBallSimulator\obj\Debug\net8.0-windows\Billiard Ball Simulator.csproj.GenerateResource.cache
+C:\Users\drake\OneDrive\Desktop\GithubRepos\education-demonstrations\Billiard Ball Simulator\BilliardBallSimulator\obj\Debug\net8.0-windows\Billiard Ball Simulator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\drake\OneDrive\Desktop\GithubRepos\education-demonstrations\Billiard Ball Simulator\BilliardBallSimulator\obj\Debug\net8.0-windows\Billiard Ball Simulator.AssemblyInfoInputs.cache
+C:\Users\drake\OneDrive\Desktop\GithubRepos\education-demonstrations\Billiard Ball Simulator\BilliardBallSimulator\obj\Debug\net8.0-windows\Billiard Ball Simulator.AssemblyInfo.cs
+C:\Users\drake\OneDrive\Desktop\GithubRepos\education-demonstrations\Billiard Ball Simulator\BilliardBallSimulator\obj\Debug\net8.0-windows\Billiard Ball Simulator.csproj.CoreCompileInputs.cache
+C:\Users\drake\OneDrive\Desktop\GithubRepos\education-demonstrations\Billiard Ball Simulator\BilliardBallSimulator\obj\Debug\net8.0-windows\Billiard Ball Simulator.sourcelink.json
+C:\Users\drake\OneDrive\Desktop\GithubRepos\education-demonstrations\Billiard Ball Simulator\BilliardBallSimulator\obj\Debug\net8.0-windows\Billiard.DEBBEC7E.Up2Date
+C:\Users\drake\OneDrive\Desktop\GithubRepos\education-demonstrations\Billiard Ball Simulator\BilliardBallSimulator\obj\Debug\net8.0-windows\Billiard Ball Simulator.dll
+C:\Users\drake\OneDrive\Desktop\GithubRepos\education-demonstrations\Billiard Ball Simulator\BilliardBallSimulator\obj\Debug\net8.0-windows\refint\Billiard Ball Simulator.dll
+C:\Users\drake\OneDrive\Desktop\GithubRepos\education-demonstrations\Billiard Ball Simulator\BilliardBallSimulator\obj\Debug\net8.0-windows\Billiard Ball Simulator.pdb
+C:\Users\drake\OneDrive\Desktop\GithubRepos\education-demonstrations\Billiard Ball Simulator\BilliardBallSimulator\obj\Debug\net8.0-windows\Billiard Ball Simulator.genruntimeconfig.cache
+C:\Users\drake\OneDrive\Desktop\GithubRepos\education-demonstrations\Billiard Ball Simulator\BilliardBallSimulator\obj\Debug\net8.0-windows\ref\Billiard Ball Simulator.dll
