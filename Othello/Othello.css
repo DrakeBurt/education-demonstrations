@@ -1,0 +1,106 @@
+header{
+    text-align: center;
+    font-size: xx-large;
+    border: 2px solid black;
+    background-color: #333;
+    color: white;
+    padding: 20px;
+
+}
+
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border: 2px solid orange;
+    padding: 20px;
+}
+
+[name="myForm"]{
+    border: 3px solid blue;
+    padding: 20px 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    background-color: #ecf1f5;
+    border-radius: 10px;
+}
+
+.inputRow
+{
+    display:flex;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+footer
+{
+    text-align: center;
+}
+
+.cell {
+    width: 50px;
+    height: 50px;
+    text-align: center;
+    font-size: 60px;
+    line-height: 50px;
+    font-weight: bold;
+    border: 1px solid lightblue;
+    background-color: gray;
+    color: black;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    display: inline-block;
+    cursor: pointer;
+}
+
+/* Top row */
+#cell_0_0, #cell_0_1, #cell_0_2, #cell_0_3, #cell_0_4, #cell_0_5, #cell_0_6, #cell_0_7 {
+    border-top: 4px solid #044586;
+}
+
+/* Bottom row */
+#cell_7_0, #cell_7_1, #cell_7_2, #cell_7_3, #cell_7_4, #cell_7_5, #cell_7_6, #cell_7_7 {
+    border-bottom: 4px solid #044586;
+}
+
+/* Left column */
+#cell_0_0, #cell_1_0, #cell_2_0, #cell_3_0, #cell_4_0, #cell_5_0, #cell_6_0, #cell_7_0 {
+    border-left: 4px solid #044586;
+}
+
+/* Right column */
+#cell_0_7, #cell_1_7, #cell_2_7, #cell_3_7, #cell_4_7, #cell_5_7, #cell_6_7, #cell_7_7 {
+    border-right: 4px solid #044586;
+}
+
+
+
+
+
+.black
+{
+  background-color: black;
+}
+
+.white
+{
+  background-color: white;
+}
+
+.valid {
+    box-shadow: 0 0 5px 2px orange;
+}
+
+
+
+#gameboard
+{
+    display: none;
+    text-align: center;
+    padding-top: 50px;
+}
