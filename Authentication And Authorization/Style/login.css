@@ -1,0 +1,197 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #1e1e2f, #2c2c3e);
+  color: #f0f0f0;
+  margin: 0;
+  padding: 0;
+}
+
+
+header, footer {
+  text-align: center;
+  padding: 1em;
+  background-color: #12121a;
+  color: #ccc;
+  border-bottom: 1px solid #333;
+}
+
+main {
+  max-width: 400px;
+  margin: 3em auto;
+  padding: 2em;
+  background-color: #2a2a3a;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px rgba(0,0,0,0.5);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 1em;
+  color: #ffffff;
+}
+
+label {
+  display: block;
+  margin-top: 1em;
+  font-weight: bold;
+}
+
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  padding: 0.75em;
+  margin-top: 0.5em;
+  border: none;
+  border-radius: 5px;
+  background-color: #3a3a4a;
+  color: #fff;
+}
+
+button {
+  width: 48%;
+  padding: 0.75em;
+  margin-top: 1em;
+  border: none;
+  border-radius: 5px;
+  background-color: #5c5cff;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #4a4ad1;
+}
+
+#responseMessage {
+  margin-top: 1em;
+  text-align: center;
+  font-weight: bold;
+  color: #ff6b6b;
+}
+
+
+
+
+#userManagementPage h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  align-items: center;
+}
+
+#userManagementPage .form-section input,
+#userManagementPage .form-section select {
+  padding: 8px;
+  margin-right: 10px;
+}
+
+#userManagementPage #addUserBtn {
+  background-color: #0077cc;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  cursor: pointer;
+}
+
+#userManagementPage #addUserBtn:hover {
+  background-color: #4a4ad1;
+}
+
+#userManagementPage table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+#userManagementPage table th,
+#userManagementPage table td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+  background-color: rgb(51, 28, 65);
+}
+
+#userManagementPage .deleteUser {
+  background-color: #cc0000;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+.centered-header {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.centered-header h2 {
+  margin-bottom: 10px;
+}
+
+#recordCount, #roleCount {
+  font-size: 14px;
+  color: #be96df;
+}
+
+#rolesTable {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+#rolesTable th, #rolesTable td {
+  padding: 8px;
+  text-align: left;
+  vertical-align: middle;
+  border-bottom: 1px solid #ccc;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.action-buttons button {
+  padding: 4px 8px;
+  font-size: 0.9em;
+  cursor: pointer;
+  border: 1px solid #888;
+  background-color: #f0f0f0;
+  border-radius: 4px;
+  transition: background-color 0.2s ease;
+}
+
+.action-buttons button:hover {
+  background-color: #e0e0e0;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.editableName {
+  background-color: #3d2338;
+  border: 1px solid #ff8af5;
+  padding: 6px;
+  border-radius: 4px;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.editableName:focus {
+  outline: none;
+  background-color: #d593fc;
+  border-color: #5c5cff;
+  box-shadow: 0 0 5px #5c5cff;
+  color: #fff;
+}
+
+#responseMessage.success {
+  color: #5cff8d;
+}
+
+#responseMessage.error {
+  color: #ff6b6b;
+}
+

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>User Management</title>
+  <link rel="stylesheet" href="../Style/login.css" />
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="../UIBackend/usermanagement.js"></script>
+</head>
+<body id="userManagementPage">
+
+   <header>
+        <h2>Lab02 - User Managment</h2>
+        <h5>By Drake Burton :3</h5>
+    </header>
+    <div class="centered-header"><h2>User Management</h2></div>
+  
+
+  <div class="form-section">
+    <input type="text" id="newUsername" placeholder="Username" />
+    <input type="password" id="newPassword" placeholder="Password" />
+    <select id="newRole"></select>
+    <button id="addUserBtn">Add User</button>
+  </div>
+  <div id="outputDiv"></div>
+  <table id="userTable">
+    <thead>
+      <tr>
+        <th>Op</th>
+        <th>UserID</th>
+        <th>UserName</th>
+        <th>Hashed Password</th>
+        <th>Change Role</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <div class="centered-header"><p id="recordCount"></p></div>
+  
+
+  <footer>
+        &copy; Drake Burton <br><br>
+        <script>
+            document.write('Last Modified:' + document.lastModified);
+        </script><br>
+        <a href="../frontEnd/index.html">Index Page</a>
+    </footer>
+</body>
+</html>

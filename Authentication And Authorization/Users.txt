@@ -1,0 +1,65 @@
+-- phpMyAdmin SQL Dump
+-- version 4.0.8
+-- http://www.phpmyadmin.net
+--
+-- Host: localhost
+-- Generation Time: Jan 24, 2014 at 01:03 PM
+-- Server version: 5.1.72-cll
+-- PHP Version: 5.3.17
+
+SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
+SET time_zone = "+00:00";
+
+
+/*!40101 SET @OLD_CHARACTER_SET_CLIENT=@@CHARACTER_SET_CLIENT */;
+/*!40101 SET @OLD_CHARACTER_SET_RESULTS=@@CHARACTER_SET_RESULTS */;
+/*!40101 SET @OLD_COLLATION_CONNECTION=@@COLLATION_CONNECTION */;
+/*!40101 SET NAMES utf8 */;
+
+--
+-- Database: `demo_project`
+--
+
+-- --------------------------------------------------------
+
+--
+-- Table structure for table `Users`
+--
+
+CREATE TABLE IF NOT EXISTS `Users` (
+  `UserID` INT NOT NULL AUTO_INCREMENT,
+  `username` VARCHAR(50) NOT NULL UNIQUE,
+  `password` TEXT NOT NULL,
+PRIMARY KEY (`UserID`)
+
+) ENGINE=InnoDB DEFAULT CHARSET=latin1;
+
+
+
+
+CREATE TABLE IF NOT EXISTS `Roles` (
+  `RoleID` INT NOT NULL AUTO_INCREMENT,
+  `RoleName` VARCHAR(50) NOT NULL UNIQUE,
+  `PermissionLevel` INT NOT NULL,
+PRIMARY KEY (`RoleID`)
+
+) ENGINE=InnoDB DEFAULT CHARSET=latin1;
+
+
+
+
+CREATE TABLE IF NOT EXISTS `UserRoles` (
+  `user_id` INT NOT NULL,
+  `role_id` INT NOT NULL,
+PRIMARY KEY (`user_id`, `role_id`),
+FOREIGN KEY (`user_id`) REFERENCES Users(`UserID`),
+FOREIGN KEY (`role_id`) REFERENCES Roles(`RoleID`)
+
+) ENGINE=InnoDB DEFAULT CHARSET=latin1;
+
+
+
+
+/*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
+/*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;
+/*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
