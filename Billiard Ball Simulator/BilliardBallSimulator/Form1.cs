@@ -1,5 +1,4 @@
-/* CMPE2300 - Pbject Oriented Programming
- * Lab2_DrakeB
+/* Billiard Ball Simulator
  * 
  * Purpose: This program will simulate a game similar to "Pool". The user will be able to hit a main
  *          ball via a cue and it will hit other balls. Each ball will have stats of their own and 
