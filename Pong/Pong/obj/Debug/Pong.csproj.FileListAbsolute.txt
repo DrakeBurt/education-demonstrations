@@ -1,0 +1,9 @@
+C:\Users\drake\OneDrive\Desktop\GithubRepos\education-demonstrations\Pong\Pong\bin\Debug\Drake_Lab2.exe.config
+C:\Users\drake\OneDrive\Desktop\GithubRepos\education-demonstrations\Pong\Pong\bin\Debug\Drake_Lab2.exe
+C:\Users\drake\OneDrive\Desktop\GithubRepos\education-demonstrations\Pong\Pong\bin\Debug\Drake_Lab2.pdb
+C:\Users\drake\OneDrive\Desktop\GithubRepos\education-demonstrations\Pong\Pong\bin\Debug\GDIDrawer.dll
+C:\Users\drake\OneDrive\Desktop\GithubRepos\education-demonstrations\Pong\Pong\obj\Debug\Pong.csproj.AssemblyReference.cache
+C:\Users\drake\OneDrive\Desktop\GithubRepos\education-demonstrations\Pong\Pong\obj\Debug\Pong.csproj.CoreCompileInputs.cache
+C:\Users\drake\OneDrive\Desktop\GithubRepos\education-demonstrations\Pong\Pong\obj\Debug\Pong.csproj.Up2Date
+C:\Users\drake\OneDrive\Desktop\GithubRepos\education-demonstrations\Pong\Pong\obj\Debug\Drake_Lab2.exe
+C:\Users\drake\OneDrive\Desktop\GithubRepos\education-demonstrations\Pong\Pong\obj\Debug\Drake_Lab2.pdb

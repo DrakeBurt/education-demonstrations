@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Term 1\\CMPE 1300\\computer-engineering-nait-cmpe1300-1241a02-DrakeBurt\\labs\\Drake_Lab2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4276C9C5-3A5F-48C6-9231-E59AA0A748B9}|Drake_Lab2\\Drake_Lab2.csproj|e:\\term 1\\cmpe 1300\\computer-engineering-nait-cmpe1300-1241a02-drakeburt\\labs\\drake_lab2\\drake_lab2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4276C9C5-3A5F-48C6-9231-E59AA0A748B9}|Drake_Lab2\\Drake_Lab2.csproj|solutionrelative:drake_lab2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Term 1\\CMPE 1300\\computer-engineering-nait-cmpe1300-1241a02-DrakeBurt\\labs\\Drake_Lab2\\Drake_Lab2\\Program.cs",
+              "RelativeDocumentMoniker": "Drake_Lab2\\Program.cs",
+              "ToolTip": "E:\\Term 1\\CMPE 1300\\computer-engineering-nait-cmpe1300-1241a02-DrakeBurt\\labs\\Drake_Lab2\\Drake_Lab2\\Program.cs",
+              "RelativeToolTip": "Drake_Lab2\\Program.cs",
+              "ViewState": "AgIAANQAAAAAAAAAAAAAAN4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-29T13:58:25.224Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
